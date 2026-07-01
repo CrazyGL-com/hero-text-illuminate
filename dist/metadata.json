@@ -1,0 +1,160 @@
+{
+  "name": "Text Illuminate",
+  "slug": "text-illuminate",
+  "version": 1,
+  "description": "A spotlight follows the cursor across the heading \u2014 letters under the beam glow and brighten, the rest fall into shadow.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "illuminate",
+    "spotlight",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": true,
+  "dateCreated": 1781222400000,
+  "poster": "/images/heroes/text-illuminate.png",
+  "install": {
+    "package": "@crazygl/hero-text-illuminate"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": true,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "light it up"
+          }
+        ]
+      },
+      {
+        "label": "Spotlight",
+        "fields": [
+          {
+            "id": "lightSource",
+            "label": "Light source",
+            "type": "select",
+            "default": "pointer",
+            "options": [
+              {
+                "label": "Follow pointer",
+                "value": "pointer"
+              },
+              {
+                "label": "Auto-orbit",
+                "value": "auto-orbit"
+              }
+            ],
+            "description": "Pick one: the spotlight either tracks the cursor or orbits on its own."
+          },
+          {
+            "id": "orbitSpeed",
+            "label": "Orbit speed",
+            "type": "slider",
+            "default": 0.9,
+            "min": 0.1,
+            "max": 3,
+            "step": 0.05,
+            "showWhen": {
+              "lightSource": "auto-orbit"
+            }
+          },
+          {
+            "id": "radius",
+            "label": "Spotlight radius (px)",
+            "type": "slider",
+            "default": 260,
+            "min": 80,
+            "max": 600,
+            "step": 5,
+            "unit": "px"
+          },
+          {
+            "id": "shadowColor",
+            "label": "Shadow colour",
+            "type": "color",
+            "default": "#1d2330"
+          },
+          {
+            "id": "lightColor",
+            "label": "Light colour",
+            "type": "color",
+            "default": "#ffffff"
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "fontSize",
+            "label": "Font size",
+            "type": "slider",
+            "default": 150,
+            "min": 32,
+            "max": 300,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 800,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}

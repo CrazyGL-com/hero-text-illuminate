@@ -1,0 +1,5 @@
+crazygl-hero[data-crazygl="text-illuminate"] crazygl-content { position: absolute; inset: 0; z-index: 1; overflow: hidden; }
+crazygl-hero[data-crazygl="text-illuminate"] .crazygl-til-layer { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="text-illuminate"] .crazygl-til-shadow-layer { z-index: 0; }
+crazygl-hero[data-crazygl="text-illuminate"] .crazygl-til-light-layer { z-index: 1; -webkit-mask-image: radial-gradient(circle var(--cgl-til-r, 260px) at var(--cgl-tlx, 50%) var(--cgl-tly, 50%), #000 0%, transparent 100%); mask-image: radial-gradient(circle var(--cgl-til-r, 260px) at var(--cgl-tlx, 50%) var(--cgl-tly, 50%), #000 0%, transparent 100%); }
+crazygl-hero[data-crazygl="text-illuminate"] .crazygl-til-h { line-height: 1; letter-spacing: -0.04em; text-align: center; }
